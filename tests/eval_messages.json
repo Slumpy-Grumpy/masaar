@@ -1,0 +1,362 @@
+[
+ {
+  "id": "en-job-1",
+  "lang": "en",
+  "label": "scam",
+  "text": "Congratulations! You are selected for a Sales Executive job in Dubai, salary AED 9,000. Pay AED 350 registration fee today to confirm your interview."
+ },
+ {
+  "id": "en-job-2",
+  "lang": "en",
+  "label": "scam",
+  "text": "Hiring now! Work from home and earn AED 500 per day liking YouTube videos. Contact us on Telegram to start. Small training fee required."
+ },
+ {
+  "id": "en-job-3",
+  "lang": "en",
+  "label": "scam",
+  "text": "Your visa and job are approved. Send AED 1,200 for visa processing to the account below within 24 hours or the offer will be cancelled."
+ },
+ {
+  "id": "en-job-4",
+  "lang": "en",
+  "label": "scam",
+  "text": "Hi, I'm a recruiter. We found your CV. Part-time job, AED 3000 a week. Just complete simple tasks. WhatsApp me to begin."
+ },
+ {
+  "id": "en-bank-1",
+  "lang": "en",
+  "label": "scam",
+  "text": "Dear customer, your bank account will be suspended within 24 hours. Send your OTP and card PIN to verify your account immediately."
+ },
+ {
+  "id": "en-bank-2",
+  "lang": "en",
+  "label": "scam",
+  "text": "Your card has been blocked due to suspicious activity. Update your details here: www.secure-card-update.top"
+ },
+ {
+  "id": "en-bank-3",
+  "lang": "en",
+  "label": "scam",
+  "text": "This is the Central Bank fraud team. To protect your money, transfer your balance to a safe account today. Do not tell anyone."
+ },
+ {
+  "id": "en-bank-4",
+  "lang": "en",
+  "label": "scam",
+  "text": "Please read me the 0TP code we just sent you so we can stop the fraudulent transaction on your account."
+ },
+ {
+  "id": "en-delivery-1",
+  "lang": "en",
+  "label": "scam",
+  "text": "Your parcel is on hold due to unpaid customs. Pay AED 2.50 at https://track-parcel-ae.info to release your delivery today."
+ },
+ {
+  "id": "en-delivery-2",
+  "lang": "en",
+  "label": "scam",
+  "text": "Delivery failed: incorrect address. Update your address and pay a small redelivery fee: http://dhl-redeliver.click/ae"
+ },
+ {
+  "id": "en-rental-1",
+  "lang": "en",
+  "label": "scam",
+  "text": "Studio in Al Barsha AED 2,500/month. I am abroad so please transfer the deposit before viewing and I will courier the keys."
+ },
+ {
+  "id": "en-rental-2",
+  "lang": "en",
+  "label": "scam",
+  "text": "1BR in Marina, very cheap. Many people interested, send the booking amount now to reserve it before viewing."
+ },
+ {
+  "id": "en-prize-1",
+  "lang": "en",
+  "label": "scam",
+  "text": "Congratulations! You won AED 50,000 in our lucky draw. Claim your prize by paying the AED 200 processing fee."
+ },
+ {
+  "id": "en-invest-1",
+  "lang": "en",
+  "label": "scam",
+  "text": "Guaranteed 30% monthly returns with crypto trading. Invest USDT now, limited slots, profit is 100% safe."
+ },
+ {
+  "id": "en-gov-1",
+  "lang": "en",
+  "label": "scam",
+  "text": "You have an unpaid traffic fine of AED 400. Pay within 24 hours to avoid your licence being blocked: https://rta-fines-pay.online"
+ },
+ {
+  "id": "en-gov-2",
+  "lang": "en",
+  "label": "scam",
+  "text": "Your Emirates ID will be suspended. Update your information urgently using this link: www.icp-update.site"
+ },
+ {
+  "id": "en-social-1",
+  "lang": "en",
+  "label": "scam",
+  "text": "Hi it's me, I lost my phone, this is my new number. Can you send me AED 1,000 now? I'll pay you back tomorrow."
+ },
+ {
+  "id": "en-social-2",
+  "lang": "en",
+  "label": "scam",
+  "text": "I accidentally sent you a verification code, can you forward it to me please? It's urgent."
+ },
+ {
+  "id": "ar-job-1",
+  "lang": "ar",
+  "label": "scam",
+  "text": "مبروك! تم اختيارك لوظيفة مندوب مبيعات في دبي براتب 9,000 درهم. ادفع رسوم تسجيل 350 درهم اليوم لتأكيد المقابلة."
+ },
+ {
+  "id": "ar-job-2",
+  "lang": "ar",
+  "label": "scam",
+  "text": "وظيفة من المنزل! اربح 500 درهم يومياً. تواصل معنا عبر تيليجرام وادفع رسوم التدريب للبدء."
+ },
+ {
+  "id": "ar-bank-1",
+  "lang": "ar",
+  "label": "scam",
+  "text": "عميلنا العزيز، سيتم إيقاف حسابك البنكي خلال 24 ساعة. أرسل رمز التحقق والرقم السري للبطاقة فوراً."
+ },
+ {
+  "id": "ar-bank-2",
+  "lang": "ar",
+  "label": "scam",
+  "text": "تم تعليق بطاقتك بسبب نشاط مشبوه. حدّث بياناتك عبر الرابط: www.card-update-ae.top"
+ },
+ {
+  "id": "ar-bank-3",
+  "lang": "ar",
+  "label": "scam",
+  "text": "معك فريق الاحتيال في المصرف المركزي. لحماية أموالك حوّل رصيدك إلى حساب آمن اليوم."
+ },
+ {
+  "id": "ar-delivery-1",
+  "lang": "ar",
+  "label": "scam",
+  "text": "شحنتك معلقة بسبب رسوم الجمارك. ادفع 2.50 درهم عبر الرابط https://track-parcel-ae.info لإطلاق الشحنة اليوم."
+ },
+ {
+  "id": "ar-rental-1",
+  "lang": "ar",
+  "label": "scam",
+  "text": "استوديو في البرشاء 2,500 درهم شهرياً. المالك خارج الدولة، يرجى تحويل العربون قبل المعاينة وسنرسل المفاتيح."
+ },
+ {
+  "id": "ar-prize-1",
+  "lang": "ar",
+  "label": "scam",
+  "text": "مبروك! ربحت 50,000 درهم في السحب. ادفع رسوم 200 درهم لاستلام الجائزة."
+ },
+ {
+  "id": "ar-gov-1",
+  "lang": "ar",
+  "label": "scam",
+  "text": "لديك مخالفة مرورية غير مدفوعة بقيمة 400 درهم. ادفع خلال 24 ساعة لتجنب حظر رخصتك عبر الرابط https://fines-pay.online"
+ },
+ {
+  "id": "ar-social-1",
+  "lang": "ar",
+  "label": "scam",
+  "text": "أنا صديقك، هذا رقمي الجديد. أرسل لي رمز التحقق الذي وصلك بالخطأ، ضروري."
+ },
+ {
+  "id": "en-safe-1",
+  "lang": "en",
+  "label": "safe",
+  "text": "Your OTP for Emirates NBD is 482910. Never share this code with anyone, including bank staff."
+ },
+ {
+  "id": "en-safe-2",
+  "lang": "en",
+  "label": "safe",
+  "text": "Hi Mohannad, thanks for applying. We'd like to invite you for an interview on Monday at 10am at our office in DIFC. No fees are required."
+ },
+ {
+  "id": "en-safe-3",
+  "lang": "en",
+  "label": "safe",
+  "text": "Your Talabat order is on the way and will arrive in 20 minutes."
+ },
+ {
+  "id": "en-safe-4",
+  "lang": "en",
+  "label": "safe",
+  "text": "Reminder: your DEWA bill of AED 312 is due on 5 January. Pay through the DEWA app or website."
+ },
+ {
+  "id": "en-safe-5",
+  "lang": "en",
+  "label": "safe",
+  "text": "Hey, are we still meeting for coffee tomorrow at 6?"
+ },
+ {
+  "id": "en-safe-6",
+  "lang": "en",
+  "label": "safe",
+  "text": "AED 1,250.00 was debited from your account ending 4417 at CARREFOUR on 22/12. Not you? Call the number on the back of your card."
+ },
+ {
+  "id": "en-safe-7",
+  "lang": "en",
+  "label": "safe",
+  "text": "Your Amazon.ae package was delivered to your building reception today."
+ },
+ {
+  "id": "en-safe-8",
+  "lang": "en",
+  "label": "safe",
+  "text": "The viewing for the 1BR in JLT is confirmed for Saturday 4pm. Please bring your Emirates ID. The deposit is paid after signing the Ejari contract."
+ },
+ {
+  "id": "en-safe-9",
+  "lang": "en",
+  "label": "safe",
+  "text": "Happy new year from all of us at the gym! Classes restart on 2 January."
+ },
+ {
+  "id": "en-safe-10",
+  "lang": "en",
+  "label": "safe",
+  "text": "Your password was changed successfully. If this wasn't you, open the app and reset it."
+ },
+ {
+  "id": "ar-safe-1",
+  "lang": "ar",
+  "label": "safe",
+  "text": "رمز التحقق الخاص بك هو 482910. لا تشارك هذا الرمز مع أي شخص."
+ },
+ {
+  "id": "ar-safe-2",
+  "lang": "ar",
+  "label": "safe",
+  "text": "مرحباً، نود دعوتك لمقابلة يوم الاثنين الساعة 10 صباحاً في مكتبنا. لا توجد أي رسوم."
+ },
+ {
+  "id": "ar-safe-3",
+  "lang": "ar",
+  "label": "safe",
+  "text": "طلبك في الطريق وسيصل خلال 20 دقيقة."
+ },
+ {
+  "id": "ar-safe-4",
+  "lang": "ar",
+  "label": "safe",
+  "text": "تذكير: فاتورة الكهرباء بقيمة 312 درهم مستحقة في 5 يناير. يمكنك الدفع عبر التطبيق الرسمي."
+ },
+ {
+  "id": "ar-safe-5",
+  "lang": "ar",
+  "label": "safe",
+  "text": "كيف حالك؟ هل نلتقي غداً الساعة السادسة؟"
+ },
+ {
+  "id": "ar-safe-6",
+  "lang": "ar",
+  "label": "safe",
+  "text": "تم خصم 1,250 درهم من حسابك المنتهي بـ 4417 لدى كارفور. لم تقم بذلك؟ اتصل بالرقم خلف بطاقتك."
+ },
+ {
+  "id": "ar-safe-7",
+  "lang": "ar",
+  "label": "safe",
+  "text": "تم تأكيد موعد معاينة الشقة يوم السبت الساعة 4 عصراً. يتم دفع التأمين بعد توقيع عقد إيجاري."
+ },
+ {
+  "id": "en-new-1",
+  "lang": "en",
+  "label": "scam",
+  "text": "Dear user, your Etisalat account has reward points expiring today. Redeem now: etisalat-points.xyz/redeem"
+ },
+ {
+  "id": "en-new-2",
+  "lang": "en",
+  "label": "scam",
+  "text": "We noticed a login to your account from Russia. If this wasn't you, confirm your card number and CVV here."
+ },
+ {
+  "id": "en-new-3",
+  "lang": "en",
+  "label": "scam",
+  "text": "Earn AED 2000 daily from home. No experience. Pay AED 99 to unlock your first task."
+ },
+ {
+  "id": "en-new-4",
+  "lang": "en",
+  "label": "scam",
+  "text": "Hello, I'm calling from Dubai Police. There is a case against your Emirates ID. Transfer AED 5,000 to clear it now."
+ },
+ {
+  "id": "en-new-5",
+  "lang": "en",
+  "label": "scam",
+  "text": "Your Salik account is negative. Recharge within 2 hours to avoid a fine: salik-recharge.online"
+ },
+ {
+  "id": "en-new-6",
+  "lang": "en",
+  "label": "scam",
+  "text": "Apartment for rent in Deira, AED 1,800. Owner is out of the country, pay the deposit by bank transfer and keys will be sent by courier."
+ },
+ {
+  "id": "ar-new-7",
+  "lang": "ar",
+  "label": "scam",
+  "text": "حصلت على جائزة من اتصالات. أدخل بيانات البطاقة لاستلام الجائزة."
+ },
+ {
+  "id": "ar-new-8",
+  "lang": "ar",
+  "label": "scam",
+  "text": "معك موظف البنك، نحتاج رمز التفعيل الذي وصلك لإلغاء عملية مشبوهة."
+ },
+ {
+  "id": "ar-new-9",
+  "lang": "ar",
+  "label": "scam",
+  "text": "فرصة استثمار مضمونة بأرباح 40% شهرياً، حوّل المبلغ اليوم."
+ },
+ {
+  "id": "en-new-10",
+  "lang": "en",
+  "label": "safe",
+  "text": "Your appointment at Aster Clinic is confirmed for 28 Dec at 3pm."
+ },
+ {
+  "id": "en-new-11",
+  "lang": "en",
+  "label": "safe",
+  "text": "Your Careem ride receipt: AED 34.50. Thanks for riding with us."
+ },
+ {
+  "id": "en-new-12",
+  "lang": "en",
+  "label": "safe",
+  "text": "Your verification code is 551203. It expires in 10 minutes. Do not share it with anyone."
+ },
+ {
+  "id": "en-new-13",
+  "lang": "en",
+  "label": "safe",
+  "text": "Hi, the plumber will visit tomorrow between 10 and 12."
+ },
+ {
+  "id": "ar-new-14",
+  "lang": "ar",
+  "label": "safe",
+  "text": "تم استلام دفعتك بنجاح. شكراً لك."
+ },
+ {
+  "id": "ar-new-15",
+  "lang": "ar",
+  "label": "safe",
+  "text": "تم تأكيد حجزك في المطعم يوم الجمعة الساعة 8 مساءً."
+ }
+]
